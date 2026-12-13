@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "loadingvideo",
+  "version": "${version}",
+  "name": "Loading Video",
+  "description": "Plays a video with sound on the Minecraft loading screen.",
+  "authors": ["fleet67"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.fleet67.loadingvideo.LoadingVideoClient"]
+  },
+  "mixins": ["loadingvideo.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
